@@ -6,6 +6,8 @@ Mathematics, Lean proofs, checks and writing by OpenAI Codex (GPT-6).
 
 [Main article](paper/fans.pdf) · [Supplement](paper/scale.pdf) · [Lean theorem](lean/Scale.lean#L156-L180) · [How to check it](review/scale.md) · [Release](https://github.com/juankysoriano/erdos-539-fans/releases/tag/v1.1.0)
 
+**Formal registration.** [Palomar 000150, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000150&version=1) records the two lower bounds with constant 2080 for positive sets and the variant allowing zero. The [registered Lean 4.37.1 revision](https://github.com/juankysoriano/erdos-539-fans/tree/8d26322077f7a8067a733f062c400991ab6108df) is preserved separately. The [machine-readable record](https://data.palomar-registry.org/entries/PALOMAR-2026-12-20-000150-v1.json) includes the theorem names, source revision, credits and review status. [Verification run](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/50633441307). The registration covers these lower bounds only.
+
 **New in v1.1.0.** Lean now checks the lower bound needed for the conjectured scale, starting with an arbitrary finite set of positive integers. The [four-page supplement](paper/scale.pdf) gives the argument and an explicit constant. The stronger constant in the [original article](paper/fans.pdf) still has a written proof.
 
 ## Result
